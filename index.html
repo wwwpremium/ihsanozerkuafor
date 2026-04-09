@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>İhsan Sözer Hair Studio | Sivas Erkek Kuaförü</title>
+<meta name="description" content="Sivas’ta profesyonel erkek kuaförü. Fade, sakal bakımı, saç kesimi ve eğitimler.">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+font-family:Inter;
+background:#0a0a0f;
+color:#fff;
+overflow-x:hidden;
+}
+
+/* ARKA PLAN NEON SWEEP */
+.bg{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+background:linear-gradient(120deg,#00f0ff20,#000,#00f0ff20);
+background-size:200% 200%;
+animation:moveBg 10s infinite linear;
+}
+
+@keyframes moveBg{
+0%{background-position:0%}
+100%{background-position:200%}
+}
+
+/* NAV */
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+padding:25px 50px;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+z-index:999;
+}
+
+nav a{
+color:#aaa;
+margin-left:20px;
+text-decoration:none;
+}
+nav a:hover{color:#00f0ff}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 20px;
+}
+
+.hero h1{
+font-family:Playfair Display;
+font-size:60px;
+color:#00f0ff;
+animation:glow 3s infinite;
+}
+
+@keyframes glow{
+0%{text-shadow:0 0 5px #00f0ff}
+50%{text-shadow:0 0 25px #00f0ff}
+100%{text-shadow:0 0 5px #00f0ff}
+}
+
+.hero p{
+opacity:.7;
+margin:15px 0 25px;
+}
+
+/* BUTTON */
+.buttons a{
+padding:12px 22px;
+border-radius:30px;
+border:1px solid #00f0ff;
+color:#00f0ff;
+text-decoration:none;
+margin:5px;
+transition:.3s;
+}
+.buttons a:hover{
+background:#00f0ff;
+color:#000;
+}
+
+/* SECTION */
+section{
+padding:110px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+font-family:Playfair Display;
+color:#00f0ff;
+}
+
+/* SERVICES */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+.service{
+background:#111;
+padding:15px;
+border-radius:10px;
+transition:.3s;
+border:1px solid #222;
+}
+.service:hover{
+transform:translateY(-5px);
+border-color:#00f0ff;
+}
+
+/* GALERİ */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+/* CONTACT */
+.contact{
+text-align:center;
+line-height:2;
+}
+
+iframe{
+width:100%;
+height:300px;
+border:0;
+border-radius:10px;
+margin-top:20px;
+}
+
+/* WHATSAPP */
+.wp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25d366;
+padding:15px;
+border-radius:50%;
+}
+
+/* MOBILE */
+@media(max-width:700px){
+.hero h1{font-size:38px}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<nav>
+<div>İhsan Sözer</div>
+<div>
+<a href="#">Ana Sayfa</a>
+<a href="#hizmet">Hizmetler</a>
+<a href="#galeri">Galeri</a>
+<a href="#iletisim">İletişim</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<h1>Kesim Sanattır</h1>
+<p>Profesyonel erkek kuaför deneyimi</p>
+
+<div class="buttons">
+<a href="tel:05541158090">Ara</a>
+<a href="https://wa.me/905541158090">WhatsApp</a>
+<a href="https://wa.me/905541158090">Randevu Al</a>
+<a href="https://www.instagram.com/ihsansozerhairstudiosivas/">Instagram</a>
+</div>
+</div>
+
+<!-- HİZMET -->
+<section id="hizmet">
+<h2>Hizmetler</h2>
+
+<div class="services">
+
+<div class="service">Fade Saç Kesimi</div>
+<div class="service">Sakal Tıraşı</div>
+<div class="service">Sıcak Havlu Tıraşı</div>
+<div class="service">Saç Boyama</div>
+<div class="service">Kafa Derisi Tedavisi</div>
+<div class="service">Perma</div>
+<div class="service">Erkek Manikür</div>
+<div class="service">Damat Paketleri</div>
+<div class="service">Özel Saç Kesimleri</div>
+<div class="service">Eğitim Programları</div>
+
+</div>
+
+</section>
+
+<!-- GALERİ -->
+<section id="galeri">
+<h2>Galeri</h2>
+<div class="gallery" id="gallery"></div>
+</section>
+
+<!-- İLETİŞİM -->
+<section id="iletisim">
+<h2>İletişim</h2>
+
+<div class="contact">
+
+<p><strong>İhsan Sözer Hair Studio</strong></p>
+
+<p>📍 Çarşıbaşı Mahallesi Kepenek Cd.<br>
+Ömer Şakar Apt Alt No:34 D4<br>
+Sivas</p>
+
+<p>📞 0554 115 80 90</p>
+
+<p>
+Her Gün: 09:00 – 22:00<br>
+Pazar: Kapalı
+</p>
+
+</div>
+
+<iframe src="https://www.google.com/maps?q=Sivas%20Kepenek%20Caddesi&output=embed"></iframe>
+
+</section>
+
+<footer style="text-align:center;padding:25px;opacity:.5">
+© 2026 İhsan Sözer Hair Studio
+</footer>
+
+<a class="wp" href="https://wa.me/905541158090">💬</a>
+
+<script>
+for(let i=1;i<=20;i++){
+let img=document.createElement("img")
+img.src="img/"+i+".jpg"
+img.onerror=()=>img.remove()
+gallery.appendChild(img)
+}
+</script>
+
+</body>
+</html>
